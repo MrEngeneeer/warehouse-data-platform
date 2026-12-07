@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+generator/env_init.ps1
+etl/env_init.ps1
